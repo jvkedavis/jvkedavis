@@ -21,6 +21,8 @@ Outside of academia, I enjoy swimming, scuba diving, painting, and spending time
 
 ## MB5370 coursework
 
+[View my Techniques in Marine Science ePortfolio](https://sites.google.com/view/jake-davis-techniques-porfolio/home) for workshop reports, figures, and interactive maps.
+
 - [Module 1 · Programming Fundamentals](https://github.com/jvkedavis/Programming-Fundamentals) — R foundations, data visualisation, and Quarto exercises.
 - [Module 2 · R for Marine Science](https://github.com/jvkedavis/R-4-Marine-Science) — Data wrangling, ecological visualisation, and analyses of estuarine fish catches and kelp forest biomass.
 - [Module 3 · Marine Genomics](https://github.com/jvkedavis/Marine-Genomics) — Unix and R Markdown workflows for genome assembly and metagenomic analysis, including the linked Black Band Disease workshop.
